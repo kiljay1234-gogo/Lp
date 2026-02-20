@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Find Your Match
+    </title>
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <style>
+      body {
+      background: url(&#39;https://i.postimg.cc/KvyDwrgB/ssstwitter-com-1759338701440-ezgif-com-video-to-gif-converter.gif&#39;) center/cover no-repeat;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .bg-blur {
+      backdrop-filter: blur(2px);
+      background-color: rgba(0, 0, 0, 0.45);
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeSlide 1.2s ease forwards;
+    }
+    @keyframes fadeSlide {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .fixed-btn {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+    }
+    </style>
+  </head>
+  <body class="relative text-white flex items-center justify-center">
+    <!-- Konten Tengah -->
+    <div class="bg-blur rounded-2xl shadow-xl p-6 text-center max-w-sm w-11/12 fade-in mt-[-4rem]">
+      <!-- Logo Instagram -->
+      <div class="flex justify-center mb-4">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo" class="w-16 h-16" />
+      </div>
+      <!-- Judul -->
+      <h1 class="text-2xl font-bold mb-2">
+        S E X
+      </h1>
+      <p class="text-sm mb-4">
+        NO NEED TO PAY
+      </p>
+      <!-- Countdown Timer -->
+      <div class="text-xl font-semibold mb-2" id="countdown">
+        05:00
+      </div>
+      <p class="text-xs mt-3 opacity-70">
+        THIS WEBSITE IS FREE
+      PLEASE CONFIRM YOUR AGE
+      </p>
+    </div>
+    <!-- Tombol CTA besar di bawah -->
+    <div class="fixed-btn">
+      <button id="ctaBtn" class="w-full bg-pink-500 hover:bg-pink-600 text-white font-semibold py-4 text-lg rounded-none">
+        CONTINUE
+      </button>
+    </div>
+    <script>
+      // Countdown Timer 5 menit
+    let time = 300; 
+    const countdownEl = document.getElementById(&#39;countdown&#39;);
+    setInterval(() =&gt; {
+      if (time &gt; 0) {
+        time--;
+        let minutes = Math.floor(time / 60);
+        let seconds = time % 60;
+        countdownEl.textContent = ${minutes}:${seconds.toString().padStart(2,&#39;0&#39;)};
+      }
+    }, 1000);
+
+    // Klik tombol CTA
+    document.getElementById(&#39;ctaBtn&#39;).addEventListener(&#39;click&#39;, function(){
+      window.location.href = &#34;https://weuphrh.best-connectionsweet.com/cb3rd4f?s1=KUYLAH&amp;cid=KUYLAH&#34;; //
+    });
+    </script>
+  </body>
+</html>
